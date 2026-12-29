@@ -1,0 +1,11 @@
+{
+  "name": "Guía de ingeniería industrial", "short_name": "Guía industrial", "lang": "es-CO",
+  "description": "Herramientas guiadas de ingeniería industrial y mejora continua.",
+  "id": "./", "start_url": "./", "scope": "./", "display": "standalone",
+  "background_color": "#121315", "theme_color": "#121315",
+  "icons": [
+    { "src": "icons/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
